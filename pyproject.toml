@@ -5,5 +5,17 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "html2text>=2025.4.15",
     "ipykernel>=7.1.0",
+    "langchain>=1.0.3",
+    "langchain-chroma>=1.0.0",
+    "langchain-community>=0.4.1",
+    "langchain-openai>=1.0.1",
+    "langchain-text-splitters>=1.0.0",
+    "langgraph>=1.0.2",
+    "nltk>=3.9.2",
+    "py-zerox>=0.0.7",
+    "pydantic>=2.12.3",
+    "streamlit>=1.51.0",
+    "unstructured[md]>=0.18.15",
 ]

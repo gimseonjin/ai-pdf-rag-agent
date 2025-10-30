@@ -8,3 +8,32 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Environment files
+.env
+*.env
+
+# Vector database
+vector_db/
+cursor_invoice_sample_collection/
+
+# Document processing output
+notebook/documents/
+documents/
+
+# Temporary files
+*.tmp
+*.temp
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
