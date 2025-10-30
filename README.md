@@ -59,7 +59,7 @@ streamlit run app.py
 ```
 
 #### 4. 웹 브라우저에서 `http://localhost:8501` 접속 시:
-![데모](imageg/image.png)
+![데모](image/image.png)
 - 📁 사이드바: PDF 업로드 및 처리
 - 💬 메인 영역: 채팅 인터페이스
 - ✨ 실시간 응답: PDF 내용 기반 답변
